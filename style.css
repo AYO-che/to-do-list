@@ -1,0 +1,160 @@
+body {
+    font-family: 'Tahoma', sans-serif;
+    background: #b687ca;
+    direction: rtl;
+    margin: 0;
+    height: 100vh; /* يأخذ طول الشاشة كامل */
+    display: flex;
+    justify-content: center; /* محاذاة أفقية في المنتصف */
+    align-items: center;     /* محاذاة عمودية في المنتصف */
+}
+
+.container {
+    max-width: 600px;
+    width: 90%;               /* يمكن تعديلها حسب الرغبة */
+    background:	#d9bcff;       /* صندوق أبيض */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #470267;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+#addBtn {
+    background: white;
+    color: #6a1b9a;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background: #e1bee7;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.task:hover {
+    transform: scale(1.01);
+}
+
+.task .date {
+    font-size: 12px;
+    color: gray;
+}
+
+.task .actions i {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    color: white;
+    border-radius: 50%;
+    margin-left: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.actions .done { background: #42a5f5; }
+.actions .edit { background: #66bb6a; }
+.actions .delete { background: #ef5350; }
+
+.actions .done:hover { background: #1e88e5; }
+.actions .edit:hover { background: #388e3c; }
+.actions .delete:hover { background: #c62828; }
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    margin: 100px auto;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.popup-content h2 {
+    margin-bottom: 15px;
+    color: #6a1b9a;
+}
+
+.popup-content input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.popup-content input:focus {
+    border-color: #8e24aa;
+}
+
+.popup-content button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+#saveTask {
+    background: #6a1b9a;
+    color: white;
+}
+
+#saveTask:hover {
+    background: #4a148c;
+}
+
+#closePopup {
+    background: #ccc;
+}
+
+#closePopup:hover {
+    background: #999;
+}
+.task.done strong {
+    text-decoration: line-through; 
+    color: gray;                  
+}
