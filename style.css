@@ -3,16 +3,16 @@ body {
     background: #b687ca;
     direction: rtl;
     margin: 0;
-    height: 100vh; /* يأخذ طول الشاشة كامل */
+    height: 100vh;
     display: flex;
-    justify-content: center; /* محاذاة أفقية في المنتصف */
-    align-items: center;     /* محاذاة عمودية في المنتصف */
+    justify-content: center; 
+    align-items: center;    
 }
 
 .container {
     max-width: 600px;
-    width: 90%;               /* يمكن تعديلها حسب الرغبة */
-    background:	#d9bcff;       /* صندوق أبيض */
+    width: 90%;               
+    background:	#d9bcff;  
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
@@ -158,3 +158,4 @@ header h1 {
     text-decoration: line-through; 
     color: gray;                  
 }
+
